@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to right,
+            #feda75,
+            #fa7e1e,
+            #d62976,
+            #962fbf,
+            #4f5bd5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.all-reels {
+    height: 100%;
+    width: 100%;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+main {
+    height: 100%;
+    width: 500px;
+    background-color: black;
+}
+
+.reels {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    position: relative;
+    scroll-snap-align: start;
+}
+
+.reels video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#bottom {
+    background: linear-gradient(rgba(0, 0, 0, 0.016), rgba(0, 0, 0, 0.897));
+    gap: 25px;
+    height: 15%;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+
+}
+
+#info img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+#info h2 {
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 300;
+    padding-top: 10px;
+
+}
+
+#info button {
+    font-size: 20px;
+    border-radius: 12px;
+    padding: 12px 15px;
+    color: white;
+    background-color: transparent;
+    border: white 3px solid;
+    margin-top: 2px;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+#info {
+    display: flex;
+    gap: 30px;
+}
+
+#bottom p {
+    color: white;
+    font-size: 20px;
+    white-space: inherit;
+    padding: 15px 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 300;
+}
+
+
+.side {
+    position: absolute;
+    right: 15px;
+    bottom: 0;
+    top: 50%;
+    transform: translateY(5%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.side h4 {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    font-weight: 400;
+}
+
+.side h4 i {
+    font-size: 36px;
+    color: white;
+}
+
+.all-reels::-webkit-scrollbar {
+    display: none;
+}
+
+.side h4 {
+    cursor: pointer;
+}
